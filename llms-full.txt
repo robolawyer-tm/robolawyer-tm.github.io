@@ -275,6 +275,7 @@ Dimensional Fields is, at its deepest level, a machine for reading the art that 
 
 ---
 
-_© robolawyer-tm • Local-first • Privacy-preserving • Human-centric_
+_© 2026 robolawyer-tm — code AGPL-3.0, text CC BY 4.0, names reserved (see COPYRIGHT.md) • Local-first • Privacy-preserving • Human-centric_
 <!-- llm: claude-sonnet-4-6 | 2026-04-27 | repos/robolawyer-tm.github.io/llms-full.txt | rewritten — new six-section structure, new order, updated prose from vivify pipeline pass, current roadmap -->
 <!-- llm: claude-opus-5-5 | 2026-09-29 | repos/robolawyer-tm.github.io/llms-full.txt | repo renamed on GitHub: vivify-inferences -> vivify-operators (links and display names) -->
+# llm: claude-opus-5-5 | 2026-11-27 | repos/robolawyer-tm.github.io/llms-full.txt | footer: licence notice (AGPL code, CC BY text, names reserved)

@@ -433,4 +433,5 @@ The broader application extends to workplace dispute resolution, mediation suppo
 
 ---
 
-_© robolawyer-tm • Local-first • Privacy-preserving • Human-centric_
+_© 2026 robolawyer-tm — code AGPL-3.0, text CC BY 4.0, names reserved (see COPYRIGHT.md) • Local-first • Privacy-preserving • Human-centric_
+<!-- llm: claude-opus-5-5 | 2026-11-27 | repos/robolawyer-tm.github.io/llms-full.md | footer: licence notice (AGPL code, CC BY text, names reserved) -->
